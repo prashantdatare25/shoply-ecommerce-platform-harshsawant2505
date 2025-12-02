@@ -268,6 +268,9 @@ export default function AuthLogin() {
             Google
           </button>
 
+
+
+          <div></div>
           <button
             onClick={() => startOAuth("github")}
             className="flex items-center gap-2 justify-center border border-gray-200 py-2 rounded-xl hover:shadow-sm"
